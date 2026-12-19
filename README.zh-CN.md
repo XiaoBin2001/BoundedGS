@@ -5,9 +5,16 @@
 
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
+## 最新动态
+
+- **2026-12-19** · 我们新增了多种显存优化方法的对比。在五个 5K 场景中，各方法使用相同的初始模型和训练视角，BoundedGS 的平均临时显存峰值比其他参测方法低 **67%–84%**。[在项目页查看完整结果](https://xiaobin2001.github.io/BoundedGS-Web/zh.html#renderer-comparison)
+- **2026-12-17** · BoundedGS 被 **ICLR 2027** 录用。
+
 ## 1. 认识 BoundedGS
 
 **BoundedGS: Memory-Efficient High-Resolution Training for 3D Gaussian Splatting**
+
+**ICLR 2027**
 
 Xiaobin Deng · Changyu Diao<sup>*</sup> · Min Li · Duanqing Xu<sup>*</sup><br>
 浙江大学 · <sup>*</sup>通讯作者
